@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+skor.json
+.pytest_cache/
+.venv/
+.DS_Store
+.done
+.published
+.env
+target/
